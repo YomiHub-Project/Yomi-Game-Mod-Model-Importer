@@ -1,9 +1,9 @@
-# Tác giả & Ghi nhận / Credits — Yomi-Game-Mod-Model-Importer
+# Tác giả & Ghi nhận / Credits
 
 Danh sách tác giả, giấy phép và mức sử dụng của các dự án GitHub và phần mềm liên quan tới **Yomi-Game Mod Launcher**.
 Authors, licences and how each GitHub project / software is used by **Yomi-Game Mod Launcher**.
 
-- Nguồn: Google Sheet "Project GitHub" (mục XXV, Rar/Zip Unpack Project, Aniyomi/Mangayomi/Nekoyomi). Giấy phép đọc từ tệp LICENSE của từng repo ngày 2026-11-30.
+- Nguồn: Google Sheet "Project GitHub" (mục XXV, Rar/Zip Unpack Project, Aniyomi/Mangayomi/Nekoyomi). Giấy phép đọc từ tệp LICENSE của từng repo ngày 2026-12-03.
 - **Đã tích hợp** = tính năng được viết lại/dùng trong app; **Tham khảo** = chỉ học ý tưởng/định dạng, không chép mã; **Không tích hợp** = loại vì an toàn (cheat, bot, tiêm DLL, can thiệp anti-cheat, bẻ khoá) hoặc không liên quan; **Đi kèm** = phát hành cùng app.
 - Tên, logo và nhãn hiệu game thuộc về chủ sở hữu tương ứng; dự án không liên kết với các nhà phát hành game.
 
@@ -55,6 +55,8 @@ Authors, licences and how each GitHub project / software is used by **Yomi-Game 
 | [ReZeroE/StarRail](https://github.com/ReZeroE/StarRail) | ReZeroE | MIT | Tham khảo / Reference |  |
 | [Sycamore0/SRStudio](https://github.com/Sycamore0/SRStudio) | Sycamore0 | MIT | Tham khảo / Reference |  |
 | [SpectrumQT/SRMI-Package](https://github.com/SpectrumQT/SRMI-Package) | SpectrumQT | GPL-3.0 | Đã tích hợp / Integrated |  |
+| [agungmubarak1453/honkai-star-rail-modding-utility](https://github.com/agungmubarak1453/honkai-star-rail-modding-utility) | agungmubarak1453 | Không có LICENSE | Tham khảo / Reference | tham khảo tiện ích mod HSR / reference HSR modding utility |
+| [yyIntsuki/IniAnchor](https://github.com/yyIntsuki/IniAnchor) | yyIntsuki | MIT | Tham khảo / Reference | tham khảo sửa INI mod HSR / reference: HSR mod INI fixing |
 
 ## Wuthering Waves Project
 
@@ -72,6 +74,18 @@ Authors, licences and how each GitHub project / software is used by **Yomi-Game 
 | [htoopuae-blip/zenless-zone-zero-mod-menu](https://github.com/htoopuae-blip/zenless-zone-zero-mod-menu) | htoopuae-blip | 404 (repo không còn) | Không còn tồn tại / Unavailable | repo đã bị xoá, 404 / repo deleted, 404 |
 | [Tian-W001/PeakyModManager_v3](https://github.com/Tian-W001/PeakyModManager_v3) | Tian-W001 | MIT | Đã tích hợp / Integrated | preset / preset |
 | [leotorrez/ZZ-Model-Importer-Assets](https://github.com/leotorrez/ZZ-Model-Importer-Assets) | leotorrez | GPL-3.0 | Tham khảo / Reference |  |
+| [Alexxxik1/ZenlessZoneZero-Toolkit](https://github.com/Alexxxik1/ZenlessZoneZero-Toolkit) | Alexxxik1 | Không có LICENSE | Không tích hợp / Not integrated | bộ công cụ can thiệp gameplay / gameplay modification toolkit |
+| [Aloy-Lockness11/ZenlessZoneZeroCharactersaAPI](https://github.com/Aloy-Lockness11/ZenlessZoneZeroCharactersaAPI) | Aloy-Lockness11 | Không có LICENSE | Tham khảo / Reference | dữ liệu nhân vật ZZZ / ZZZ character data |
+| [Amer302/zenless-zone-zero-mod-suite](https://github.com/Amer302/zenless-zone-zero-mod-suite) | Amer302 | Không có LICENSE | Không tích hợp / Not integrated | bộ công cụ can thiệp gameplay / gameplay modification suite |
+| [DrHaZe1888/Zenless-Zone-Zero-Hack](https://github.com/DrHaZe1888/Zenless-Zone-Zero-Hack) | DrHaZe1888 | Không có LICENSE | Không tích hợp / Not integrated | hack/cheat / hack/cheat |
+| [OneDragon-Anything/ZenlessZoneZero-OneDragon](https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon) | OneDragon-Anything | GPL-3.0 | Không tích hợp / Not integrated | tự động hoá gameplay (bot) / gameplay automation (bot) |
+| [Robensp4b/ZenlessZoneZero-EnhanceMenu](https://github.com/Robensp4b/ZenlessZoneZero-EnhanceMenu) | Robensp4b | Không có LICENSE | Không tích hợp / Not integrated | menu can thiệp gameplay / gameplay menu |
+| [Saktumi/My-Unity-Project-ZenlessZeroZone](https://github.com/Saktumi/My-Unity-Project-ZenlessZeroZone) | Saktumi | Không có LICENSE | Không tích hợp / Not integrated | dự án Unity cá nhân, không liên quan / personal Unity project, unrelated |
+| [Vonksdesu/ZZZ-Mod-Fixer](https://github.com/Vonksdesu/ZZZ-Mod-Fixer) | Vonksdesu | MIT | Tham khảo / Reference | tham khảo sửa hash mod ZZZ (dùng chung cơ chế Sửa skin sau cập nhật game) / reference for ZZZ mod hash fixes (same mechanism as Fix skin after update) |
+| [gabi358/zenless-zone-zero-nsfw-patchworks](https://github.com/gabi358/zenless-zone-zero-nsfw-patchworks) | gabi358 | Không có LICENSE | Không tích hợp / Not integrated | (18+) nội dung 18+ can thiệp game / 18+ game patch |
+| [hamidbram81-maker/zenless-zone-zero-mod-menu](https://github.com/hamidbram81-maker/zenless-zone-zero-mod-menu) | hamidbram81-maker | Không có LICENSE | Không tích hợp / Not integrated | mod menu can thiệp gameplay / gameplay mod menu |
+| [natanarcosta/zzz-mm](https://github.com/natanarcosta/zzz-mm) | natanarcosta | MIT | Tham khảo / Reference | tham khảo trình quản lý mod ZZZ / reference ZZZ mod manager |
+| [zemcius/zenless-zone-zero-nsfw-enhancer](https://github.com/zemcius/zenless-zone-zero-nsfw-enhancer) | zemcius | Không có LICENSE | Không tích hợp / Not integrated | (18+) nội dung 18+ can thiệp game / 18+ game patch |
 
 ## Arknight: Endfield Project
 
@@ -93,6 +107,20 @@ Authors, licences and how each GitHub project / software is used by **Yomi-Game 
 | [tadeoabbruzzese/TowerOfFantasy-Project](https://github.com/tadeoabbruzzese/TowerOfFantasy-Project) | tadeoabbruzzese | Không có LICENSE | Đã tích hợp / Integrated | .pak / .pak |
 | [Julienraptor01/OLD-ToF-Input-Patcher](https://github.com/Julienraptor01/OLD-ToF-Input-Patcher) | Julienraptor01 | Không có LICENSE | Không tích hợp / Not integrated | sửa input/gameplay / modifies input/gameplay |
 | [smmeneze/tower-of-fantasy-adult-enhancements](https://github.com/smmeneze/tower-of-fantasy-adult-enhancements) | smmeneze | Không có LICENSE | Tham khảo / Reference | (18+) chỉ hiện khi NSFW / shown only when NSFW |
+| [Hollow288/hotta-data-builder](https://github.com/Hollow288/hotta-data-builder) | Hollow288 | Không có LICENSE | Tham khảo / Reference | dữ liệu/công cụ ToF, không liên quan cài mod / ToF data/tool, not about installing mods |
+| [Koko-boya/TowerOfFantasy](https://github.com/Koko-boya/TowerOfFantasy) | Koko-boya | GPL-3.0 | Tham khảo / Reference | dữ liệu/công cụ ToF, không liên quan cài mod / ToF data/tool, not about installing mods |
+| [Kramar1337/Tower-of-Fantasy-AHK-flex](https://github.com/Kramar1337/Tower-of-Fantasy-AHK-flex) | Kramar1337 | Không có LICENSE | Không tích hợp / Not integrated | macro AHK tự động hoá gameplay / AHK gameplay macro |
+| [Leoquinity/TowerOfFantasy-BypassDebuggerDetection](https://github.com/Leoquinity/TowerOfFantasy-BypassDebuggerDetection) | Leoquinity | AGPL-3.0 | Không tích hợp / Not integrated | vượt chống gỡ lỗi/anti-cheat / anti-debug/anti-cheat bypass |
+| [MrKkyle/React-Project](https://github.com/MrKkyle/React-Project) | MrKkyle | Không có LICENSE | Tham khảo / Reference | dữ liệu/công cụ ToF, không liên quan cài mod / ToF data/tool, not about installing mods |
+| [Riunia/ToFData](https://github.com/Riunia/ToFData) | Riunia | Không có LICENSE | Tham khảo / Reference | dữ liệu/công cụ ToF, không liên quan cài mod / ToF data/tool, not about installing mods |
+| [Tower-of-Fantasy-Cheats/.github](https://github.com/Tower-of-Fantasy-Cheats/.github) | Tower-of-Fantasy-Cheats | MIT | Không tích hợp / Not integrated | cheat / cheat |
+| [apache1123/tof-tools](https://github.com/apache1123/tof-tools) | apache1123 | MIT | Tham khảo / Reference | dữ liệu/công cụ ToF, không liên quan cài mod / ToF data/tool, not about installing mods |
+| [biellSilva/toweroffantasy.api](https://github.com/biellSilva/toweroffantasy.api) | biellSilva | Khác (xem LICENSE) | Tham khảo / Reference | dữ liệu/công cụ ToF, không liên quan cài mod / ToF data/tool, not about installing mods |
+| [ceribe/tower-of-fantasy-assistant](https://github.com/ceribe/tower-of-fantasy-assistant) | ceribe | Không có LICENSE | Tham khảo / Reference | dữ liệu/công cụ ToF, không liên quan cài mod / ToF data/tool, not about installing mods |
+| [faberuser/tof-autopak](https://github.com/faberuser/tof-autopak) | faberuser | MIT | Tham khảo / Reference | tham khảo đóng gói .pak / reference: .pak packaging |
+| [nandakho/tools-of-fantasy](https://github.com/nandakho/tools-of-fantasy) | nandakho | MIT | Tham khảo / Reference | dữ liệu/công cụ ToF, không liên quan cài mod / ToF data/tool, not about installing mods |
+| [smilekritik/tof-datamine-site](https://github.com/smilekritik/tof-datamine-site) | smilekritik | Không có LICENSE | Tham khảo / Reference | dữ liệu/công cụ ToF, không liên quan cài mod / ToF data/tool, not about installing mods |
+| [xDelph/tower-of-fantasy-app](https://github.com/xDelph/tower-of-fantasy-app) | xDelph | MIT | Tham khảo / Reference | dữ liệu/công cụ ToF, không liên quan cài mod / ToF data/tool, not about installing mods |
 
 ## XXMI Launcher
 
@@ -131,6 +159,7 @@ Authors, licences and how each GitHub project / software is used by **Yomi-Game 
 | [XXMI Libs (3dmloader.dll, d3d11.dll)](https://github.com/SpectrumQT/XXMI-Libs-Package) | SpectrumQT (dựa trên 3Dmigoto của bo3b) | GPL-3.0 | Đi kèm / Bundled | tải lúc chạy từ Releases gốc / downloaded at runtime from upstream Releases |
 | [Gói importer GIMI/HIMI/SRMI/WWMI/ZZMI/EFMI](https://github.com/YomiHub-Project/Yomi-Game-Mod-Model-Importer) | SilentNightSound, leotorrez, SpectrumQT | GPL-3.0 (HIMI/SRMI: không có LICENSE) | Đi kèm / Bundled | tải lúc chạy từ Releases gốc (danh mục Yomi-Game-Mod-Model-Importer) / downloaded at runtime from upstream Releases (Yomi-Game-Mod-Model-Importer catalog) |
 | [Dữ liệu Genshin](https://github.com/tokafew420/genshin-impact-tools) | tokafew420 | MIT | Đi kèm / Bundled | dữ liệu Công cụ Genshin trên Yomi-Website / Genshin tools data hosted on Yomi-Website |
+| [Microsoft Edge WebView2 SDK (WebView2Loader.dll)](https://www.nuget.org/packages/Microsoft.Web.WebView2) | Microsoft | BSD-3-Clause | Đi kèm / Bundled | WebView2Loader.dll cạnh exe, nạp động (Win10+); Win7/8 mở trình duyệt ngoài / WebView2Loader.dll next to the exe, loaded dynamically (Win10+); Win7/8 open the system browser |
 
 ---
 *Sinh tự động bởi `tools_src/gen_credits.py` từ `docs/credits.json` (Yomi-Game-Mode).*
