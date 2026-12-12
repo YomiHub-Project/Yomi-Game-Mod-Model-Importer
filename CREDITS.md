@@ -159,7 +159,7 @@ Authors, licences and how each GitHub project / software is used by **Yomi-Game 
 | [XXMI Libs (3dmloader.dll, d3d11.dll)](https://github.com/SpectrumQT/XXMI-Libs-Package) | SpectrumQT (dựa trên 3Dmigoto của bo3b) | GPL-3.0 | Đi kèm / Bundled | tải lúc chạy từ Releases gốc / downloaded at runtime from upstream Releases |
 | [Gói importer GIMI/HIMI/SRMI/WWMI/ZZMI/EFMI](https://github.com/YomiHub-Project/Yomi-Game-Mod-Model-Importer) | SilentNightSound, leotorrez, SpectrumQT | GPL-3.0 (HIMI/SRMI: không có LICENSE) | Đi kèm / Bundled | tải lúc chạy từ Releases gốc (danh mục Yomi-Game-Mod-Model-Importer) / downloaded at runtime from upstream Releases (Yomi-Game-Mod-Model-Importer catalog) |
 | [Dữ liệu Genshin](https://github.com/tokafew420/genshin-impact-tools) | tokafew420 | MIT | Đi kèm / Bundled | dữ liệu Công cụ Genshin trên Yomi-Website / Genshin tools data hosted on Yomi-Website |
-| [Microsoft Edge WebView2 SDK (WebView2Loader.dll)](https://www.nuget.org/packages/Microsoft.Web.WebView2) | Microsoft | BSD-3-Clause | Đi kèm / Bundled | WebView2Loader.dll cạnh exe, nạp động (Win10+); Win7/8 mở trình duyệt ngoài / WebView2Loader.dll next to the exe, loaded dynamically (Win10+); Win7/8 open the system browser |
+| [Microsoft.Web.WebView2 1.0.4370.26 (WebView2Loader.dll)](https://www.nuget.org/packages/Microsoft.Web.WebView2) | Microsoft | BSD-3-Clause | Đi kèm / Bundled | WebView2Loader.dll cạnh exe, nạp động (Win10+); Win7/8 mở trình duyệt ngoài / WebView2Loader.dll next to the exe, loaded dynamically (Win10+); Win7/8 open the system browser |
 
 ---
 *Sinh tự động bởi `tools_src/gen_credits.py` từ `docs/credits.json` (Yomi-Game-Mode).*

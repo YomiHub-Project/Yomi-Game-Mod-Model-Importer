@@ -31,7 +31,7 @@
 - [Ghi nhận / Acknowledgements](#acknowledgement)
 
 ## 🧐 Giới thiệu / About <a name = "about"></a>
-Kho này chứa **toàn bộ cài đặt Model Importer** mà launcher dùng (sheet Update, dòng 32): nguồn phát hành, tên gói, cách nạp mod, tệp
+Kho này chứa **toàn bộ cài đặt Model Importer** mà launcher dùng (sheet Update, dòng 32; liên kết website: [Yomi-Website / game-mod](https://yomihub-project.github.io/Yomi-Website/game-mod/)): nguồn phát hành, tên gói, cách nạp mod, tệp
 phiên bản, tệp bắt buộc khi kiểm tra toàn vẹn, các khoá `d3dx.ini` launcher ghi, cùng tác giả và giấy phép của từng importer.
 Launcher **0.0.8** đọc `importers.json` từ kho này (lưu cache, có bản dự phòng trong exe nên vẫn chạy khi ngoại tuyến).
 
@@ -88,6 +88,7 @@ Khi tác giả importer đổi tên gói hoặc repo, mở PR sửa `importers.j
   **bo3b**, DarkStarSword, Chiri (3Dmigoto). Xem bảng đầy đủ trong [CREDITS.md](CREDITS.md).
 
 ## 🎉 Ghi nhận / Acknowledgements <a name = "acknowledgement"></a>
+- [Yomi-Game Mod Launcher](https://github.com/YomiHub-Project/Yomi-Game-Mode) · [Yomi-Website / game-mod](https://yomihub-project.github.io/Yomi-Website/game-mod/) · [Hướng dẫn / Guide](https://yomihub-project.github.io/Yomi-Website/game-mod/guide.html).
 - SpectrumQT/XXMI-Launcher & XXMI-Installer (cách nạp mod, tên gói), TwintailTeam/TwintailLauncher (dữ liệu game), StarBobis/MIMITools.
 - Tên, logo và nhãn hiệu game thuộc về chủ sở hữu tương ứng; dự án không liên kết với nhà phát hành.
 
